@@ -7,13 +7,13 @@ It uses the OpenWeather API to fetch weather data and displays:
 - **Weather description with emoji**
 
 # Tech Stack:
-**HTML**
-**CSS**
-**JavaScript – Logic and API integration**
-**OpenWeather API – For fetching live weather data**
+- **HTML**
+- **CSS**
+- **JavaScript – Logic and API integration**
+- **OpenWeather API – For fetching live weather data**
 
 # Live Demo:
-Click here to view the app()
+[Click here to view the app](https://satyamgwal-fullstack.github.io/Weather-App/)
 
 # How It Works:
 - **Type the city name in the input box.**
