@@ -1,5 +1,5 @@
 # Weather-App
-This is a simple weather app that shows the current weather of any Indian city.
+This is a simple weather app that shows the current weather of any city.
 It uses the OpenWeather API to fetch weather data and displays:
 - **City name**
 - **Temperature in °C**
